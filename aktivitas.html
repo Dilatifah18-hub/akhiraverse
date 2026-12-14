@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aktivitas | AKHIRAVERSE</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="activity-page">
+
+    
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="index.html" class="logo">AKHIRA<span>VERSE</span></a>
+
+    <div class="nav-menu">
+        <a href="index.html">Beranda</a>
+        <a href="materi.html">Materi</a>
+        <a href="aktivitas.html" class="active">Aktivitas</a>
+        <a href="kuis.html">Kuis</a>
+        <a href="video.html">Video</a>
+    </div>
+
+    <a href="materi.html" class="nav-cta">Kembali ke Materi <span>↗</span></a>
+</nav>
+
+    <main class="activity-container">
+
+        <!-- =========================
+             HALAMAN UTAMA AKTIVITAS
+        ========================== -->
+        <section id="activity-home" class="activity-screen active">
+
+            
+<div class="activity-hero activity-hero-new">
+
+    <div class="activity-hero-text">
+        <span class="activity-eyebrow">LET'S LEARN AND PRACTICE!</span>
+
+        <h1>Saatnya Menguji<br>Pemahamanmu!</h1>
+
+        <p>
+            Kamu sudah mempelajari iman kepada hari akhir.
+            Sekarang, waktunya menguji pemahaman dan menerapkannya
+            melalui berbagai aktivitas seru!
+        </p>
+
+        <div class="activity-progress-card">
+            <div class="progress-info">
+                <strong>Progres Pembelajaran</strong>
+                <span id="progress-text">0 dari 4 aktivitas selesai</span>
+            </div>
+
+            <div class="progress-track">
+                <div id="progress-fill" class="progress-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="activity-hero-visual">
+        <div class="activity-hero-image-frame">
+            <img
+                src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&w=1000&q=85"
+                alt="Al-Qur'an terbuka di atas rehal"
+            >
+            <div class="activity-image-label">
+                <strong>A Journey of Faith</strong>
+                <small>Learn • Reflect • Grow</small>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+
+
+            <div class="activity-grid">
+
+                <article class="activity-card">
+                    <div class="activity-card-top">
+                        <div class="activity-card-image">
+    <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=500&q=85"
+         alt="Catatan pembelajaran">
+</div>
+                        <span class="activity-tag">AKTIVITAS 01</span>
+                    </div>
+
+                    <h3>Cocokkan Konsep</h3>
+                    <p>
+                        Pasangkan istilah dalam peristiwa hari akhir
+                        dengan pengertian yang tepat.
+                    </p>
+
+                    <div class="activity-card-bottom">
+                        <span>5 pasangan konsep</span>
+                        <button onclick="openActivity('match-screen')">
+                            Mulai <span>→</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="activity-card">
+                    <div class="activity-card-top">
+                        <div class="activity-card-image">
+    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=500&q=85"
+         alt="Menyusun dan mengerjakan latihan">
+</div>
+                        <span class="activity-tag">AKTIVITAS 02</span>
+                    </div>
+
+                    <h3>Susun Urutan</h3>
+                    <p>
+                        Susun tahapan peristiwa setelah hari kiamat
+                        sesuai dengan urutan yang benar.
+                    </p>
+
+                    <div class="activity-card-bottom">
+                        <span>6 tahapan peristiwa</span>
+                        <button onclick="openActivity('order-screen')">
+                            Mulai <span>→</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="activity-card">
+                    <div class="activity-card-top">
+                        <div class="activity-card-image">
+    <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=500&q=85"
+         alt="Perencanaan kegiatan sehari-hari">
+</div>
+                        <span class="activity-tag">AKTIVITAS 03</span>
+                    </div>
+
+                    <h3>Tantangan Kehidupan</h3>
+                    <p>
+                        Hadapi situasi sehari-hari dan pilih perilaku
+                        yang mencerminkan iman kepada hari akhir.
+                    </p>
+
+                    <div class="activity-card-bottom">
+                        <span>3 studi kasus</span>
+                        <button onclick="openActivity('case-screen')">
+                            Mulai <span>→</span>
+                        </button>
+                    </div>
+                </article>
+
+
+                <article class="activity-card">
+                    <div class="activity-card-top">
+                        <div class="activity-card-image">
+    <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=500&q=85"
+         alt="Kegiatan belajar dan evaluasi">
+</div>
+                        <span class="activity-tag">AKTIVITAS 04</span>
+                    </div>
+
+                    <h3>Kuis Evaluasi</h3>
+                    <p>
+                        Uji pemahamanmu melalui pertanyaan pilihan
+                        ganda tentang seluruh materi.
+                    </p>
+
+                    <div class="activity-card-bottom">
+                        <span>5 soal pilihan ganda</span>
+                        <button onclick="openActivity('quiz-screen')">
+                            Mulai <span>→</span>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+
+
+            <div class="activity-reminder">
+                <span>✦</span>
+                <div>
+                    <strong>Ingat!</strong>
+                    <p>
+                        Kerjakan setiap aktivitas dengan teliti.
+                        Tidak perlu terburu-buru, karena setiap latihan
+                        adalah kesempatan untuk belajar lebih baik.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+
+
+        
+<!-- =========================
+     AKTIVITAS 01: COCOKKAN KONSEP
+========================== -->
+<section id="match-screen" class="activity-screen">
+
+    <div class="activity-work-header">
+        <button class="back-to-list" onclick="backToActivities()">← Kembali ke aktivitas</button>
+        <span class="activity-tag">AKTIVITAS 01</span>
+    </div>
+
+    <!-- JUDUL AKTIVITAS -->
+    <div class="activity-work-title">
+        <div class="activity-icon">
+            <img src="https://toko-muslim.com/images/product/2025/03/Buku-Anak-Seri-Road-To-Akhirat-Hari-Kebangkitan-Hingga-Surga-Neraka-Set-10-Jilid-5.jpg"
+                 alt="Ilustrasi pembelajaran hari akhir">
+        </div>
+        <div>
+            <h1>Cocokkan Konsep</h1>
+            <p>Pasangkan istilah dengan pengertian yang tepat.</p>
+        </div>
+    </div>
+
+    <!-- PETUNJUK -->
+    <div class="instruction-box">
+        <strong>Petunjuk pengerjaan</strong>
+        <p>
+            Pilih pengertian yang sesuai untuk setiap istilah.
+            Setelah selesai, tekan tombol periksa jawaban.
+        </p>
+    </div>
+
+    <!-- DAFTAR PERTANYAAN -->
+    <div class="matching-list">
+
+        <div class="matching-row">
+            <div class="matching-question">
+                <img src="https://parboaboa.com/_next/image?q=75&url=https%3A%2F%2Fapi.parboaboa.com%2Fpublic%2Fimage%2Fmain%2FYAUMUL-BAATS.webp&w=3840"
+                     alt="Ilustrasi Yaumul Ba'ats">
+                <label for="match-1">1. Yaumul Ba'ats</label>
+            </div>
+            <select id="match-1">
+                <option value="">Pilih pengertian...</option>
+                <option value="a">Hari dikumpulkannya manusia di Padang Mahsyar</option>
+                <option value="b">Hari dibangkitkannya manusia dari alam kubur</option>
+                <option value="c">Hari perhitungan amal perbuatan manusia</option>
+                <option value="d">Hari penimbangan amal perbuatan manusia</option>
+                <option value="e">Masa menunggu setelah kematian</option>
+            </select>
+        </div>
+
+        <div class="matching-row">
+            <div class="matching-question">
+                <img src="https://files.idyllic.app/files/static/1787158?optimizer=image&width=640"
+                     alt="Ilustrasi Yaumul Mahsyar">
+                <label for="match-2">2. Yaumul Mahsyar</label>
+            </div>
+            <select id="match-2">
+                <option value="">Pilih pengertian...</option>
+                <option value="a">Hari dikumpulkannya manusia di Padang Mahsyar</option>
+                <option value="b">Hari dibangkitkannya manusia dari alam kubur</option>
+                <option value="c">Hari perhitungan amal perbuatan manusia</option>
+                <option value="d">Hari penimbangan amal perbuatan manusia</option>
+                <option value="e">Masa menunggu setelah kematian</option>
+            </select>
+        </div>
+
+        <div class="matching-row">
+            <div class="matching-question">
+                <img src="https://toko-muslim.com/images/product/2025/03/Buku-Anak-Seri-Road-To-Akhirat-Hari-Kebangkitan-Hingga-Surga-Neraka-Set-10-Jilid-5.jpg"
+                     alt="Ilustrasi catatan amal Yaumul Hisab">
+                <label for="match-3">3. Yaumul Hisab</label>
+            </div>
+            <select id="match-3">
+                <option value="">Pilih pengertian...</option>
+                <option value="a">Hari dikumpulkannya manusia di Padang Mahsyar</option>
+                <option value="b">Hari dibangkitkannya manusia dari alam kubur</option>
+                <option value="c">Hari perhitungan amal perbuatan manusia</option>
+                <option value="d">Hari penimbangan amal perbuatan manusia</option>
+                <option value="e">Masa menunggu setelah kematian</option>
+            </select>
+        </div>
+
+        <div class="matching-row">
+            <div class="matching-question">
+                <img src="https://substackcdn.com/image/fetch/%24s_%21tTrI%21%2Cw_1456%2Cc_limit%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8d7fcd12-bce6-4335-807c-2796251eacc0_1536x1024.png"
+                     alt="Ilustrasi timbangan Yaumul Mizan">
+                <label for="match-4">4. Yaumul Mizan</label>
+            </div>
+            <select id="match-4">
+                <option value="">Pilih pengertian...</option>
+                <option value="a">Hari dikumpulkannya manusia di Padang Mahsyar</option>
+                <option value="b">Hari dibangkitkannya manusia dari alam kubur</option>
+                <option value="c">Hari perhitungan amal perbuatan manusia</option>
+                <option value="d">Hari penimbangan amal perbuatan manusia</option>
+                <option value="e">Masa menunggu setelah kematian</option>
+            </select>
+        </div>
+
+        <div class="matching-row">
+            <div class="matching-question">
+                <img src="https://islamicmentors.com/wp-content/uploads/2024/10/Stages-of-Life-After-Death.webp"
+                     alt="Ilustrasi perjalanan alam Barzakh">
+                <label for="match-5">5. Yaumul Barzakh</label>
+            </div>
+            <select id="match-5">
+                <option value="">Pilih pengertian...</option>
+                <option value="a">Hari dikumpulkannya manusia di Padang Mahsyar</option>
+                <option value="b">Hari dibangkitkannya manusia dari alam kubur</option>
+                <option value="c">Hari perhitungan amal perbuatan manusia</option>
+                <option value="d">Hari penimbangan amal perbuatan manusia</option>
+                <option value="e">Masa menunggu setelah kematian</option>
+            </select>
+        </div>
+
+    </div>
+
+    <div id="match-feedback" class="activity-feedback" aria-live="polite"></div>
+
+    <div class="activity-actions">
+        <button class="primary-button" onclick="checkMatching()">Periksa Jawaban</button>
+        <button class="secondary-button" onclick="resetMatching()">Ulangi</button>
+    </div>
+
+    <button class="complete-button" id="match-complete" onclick="completeActivity(1)" hidden>
+        Selesai dan Kembali ke Aktivitas →
+    </button>
+
+</section>
+
+
+
+
+      
+<!-- =========================
+     AKTIVITAS 02: SUSUN URUTAN
+========================== -->
+<section id="order-screen" class="activity-screen">
+
+    <div class="activity-work-header">
+        <button class="back-to-list" onclick="backToActivities()">← Kembali ke aktivitas</button>
+        <span class="activity-tag">AKTIVITAS 02</span>
+    </div>
+
+    <div class="activity-work-title">
+        <div class="activity-icon">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=300&q=85"
+                 alt="Ilustrasi catatan pembelajaran">
+        </div>
+        <div>
+            <h1>Susun Urutan Peristiwa</h1>
+            <p>Atur tahapan peristiwa setelah hari kiamat.</p>
+        </div>
+    </div>
+
+    <div class="instruction-box">
+        <strong>Petunjuk pengerjaan</strong>
+        <p>
+            Tekan dan tahan ikon titik-titik, lalu geser kartu
+            untuk menyusun tahapan peristiwa dari urutan pertama hingga terakhir.
+        </p>
+    </div>
+
+    <div id="order-list" class="order-list">
+
+        <div class="order-item" data-step="4">
+            <span class="order-number"></span>
+            <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?auto=format&fit=crop&w=300&q=85"
+                 alt="Ilustrasi Yaumul Mizan">
+            <strong>Yaumul Mizan</strong>
+            <span class="drag-handle" aria-label="Geser kartu">⠿</span>
+        </div>
+
+        <div class="order-item" data-step="1">
+            <span class="order-number"></span>
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=300&q=85"
+                 alt="Ilustrasi kebangkitan">
+            <strong>Yaumul Ba'ats</strong>
+            <span class="drag-handle" aria-label="Geser kartu">⠿</span>
+        </div>
+
+        <div class="order-item" data-step="5">
+            <span class="order-number"></span>
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=300&q=85"
+                 alt="Ilustrasi kehidupan akhirat">
+            <strong>Yaumul Jaza'</strong>
+            <span class="drag-handle" aria-label="Geser kartu">⠿</span>
+        </div>
+
+        <div class="order-item" data-step="2">
+            <span class="order-number"></span>
+            <img src="https://files.idyllic.app/files/static/1787007?optimizer=image&width=640"
+                 alt="Ilustrasi Yaumul Mahsyar">
+            <strong>Yaumul Mahsyar</strong>
+            <span class="drag-handle" aria-label="Geser kartu">⠿</span>
+        </div>
+
+        <div class="order-item" data-step="3">
+            <span class="order-number"></span>
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=300&q=85"
+                 alt="Ilustrasi catatan amal">
+            <strong>Yaumul Hisab</strong>
+            <span class="drag-handle" aria-label="Geser kartu">⠿</span>
+        </div>
+
+        <div class="order-item" data-step="0">
+            <span class="order-number"></span>
+            <img src="https://islamicmentors.com/wp-content/uploads/2024/10/Stages-of-Life-After-Death.webp"
+                 alt="Ilustrasi Yaumul Barzakh">
+            <strong>Yaumul Barzakh</strong>
+            <span class="drag-handle" aria-label="Geser kartu">⠿</span>
+        </div>
+
+    </div>
+
+    <div id="order-feedback" class="activity-feedback" aria-live="polite"></div>
+
+    <button class="complete-button" id="order-complete"
+    onclick="completeActivity(2)" hidden>
+    Selesai dan Kembali ke Aktivitas →
+</button>
+
+    <div class="activity-actions">
+        <button class="primary-button" onclick="checkOrder()">Periksa Urutan</button>
+        <button class="secondary-button" onclick="resetOrder()">Ulangi</button>
+    </div>
+
+    <button class="complete-button" id="order-complete" onclick="completeActivity(2)" hidden>
+        Selesai dan Kembali ke Aktivitas →
+    </button>
+    
+
+</section>
+
+
+
+        <!-- =========================
+             AKTIVITAS 03: STUDI KASUS
+        ========================== -->
+        <section id="case-screen" class="activity-screen">
+
+            <div class="activity-work-header">
+                <button class="back-to-list" onclick="backToActivities()">← Kembali ke aktivitas</button>
+                <span class="activity-tag">AKTIVITAS 03</span>
+            </div>
+
+            <div class="activity-work-title">
+                <span class="activity-icon">💭</span>
+                <div>
+                    <h1>Tantangan Kehidupan</h1>
+                    <p>Temukan perilaku yang mencerminkan iman kepada hari akhir.</p>
+                </div>
+            </div>
+
+            <div class="instruction-box">
+                <strong>Petunjuk pengerjaan</strong>
+                <p>
+                    Bacalah setiap situasi, kemudian pilih tindakan
+                    yang paling tepat.
+                </p>
+            </div>
+
+            <div class="case-question">
+                <span class="question-label">KASUS 01</span>
+                <h3>Menemukan Barang Milik Orang Lain</h3>
+                <p>
+                    Saat berada di sekolah, kamu menemukan dompet milik
+                    teman yang tertinggal. Tidak ada orang yang melihatmu.
+                    Apa yang sebaiknya kamu lakukan?
+                </p>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-1" value="a">
+                    <span>Menyimpan dompet tersebut karena tidak ada yang melihat.</span>
+                </label>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-1" value="b">
+                    <span>Menyerahkan dompet kepada guru agar dikembalikan kepada pemiliknya.</span>
+                </label>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-1" value="c">
+                    <span>Membiarkan dompet tersebut di tempat semula.</span>
+                </label>
+            </div>
+
+            <div class="case-question">
+                <span class="question-label">KASUS 02</span>
+                <h3>Menghadapi Ujian</h3>
+                <p>
+                    Ketika ujian berlangsung, temanmu mengajak untuk
+                    bekerja sama dengan cara menyontek. Apa tindakanmu?
+                </p>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-2" value="a">
+                    <span>Ikut menyontek agar mendapatkan nilai tinggi.</span>
+                </label>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-2" value="b">
+                    <span>Mengabaikan aturan karena semua teman melakukannya.</span>
+                </label>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-2" value="c">
+                    <span>Mengerjakan ujian dengan jujur sesuai kemampuan sendiri.</span>
+                </label>
+            </div>
+
+            <div class="case-question">
+                <span class="question-label">KASUS 03</span>
+                <h3>Memanfaatkan Waktu Luang</h3>
+                <p>
+                    Kamu memiliki waktu luang setelah menyelesaikan
+                    tugas sekolah. Bagaimana sebaiknya kamu memanfaatkannya?
+                </p>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-3" value="a">
+                    <span>Menggunakan waktu untuk kegiatan bermanfaat dan beristirahat secukupnya.</span>
+                </label>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-3" value="b">
+                    <span>Menghabiskan seluruh waktu untuk bermain tanpa batas.</span>
+                </label>
+
+                <label class="choice-option">
+                    <input type="radio" name="case-3" value="c">
+                    <span>Menunda semua kegiatan baik untuk hari berikutnya.</span>
+                </label>
+            </div>
+
+            <div id="case-feedback" class="activity-feedback" aria-live="polite"></div>
+
+            <div class="activity-actions">
+                <button class="primary-button" onclick="checkCases()">Periksa Jawaban</button>
+                <button class="secondary-button" onclick="resetCases()">Ulangi</button>
+            </div>
+
+            <button class="complete-button" id="case-complete" onclick="completeActivity(3)" hidden>
+                Selesai dan Kembali ke Aktivitas →
+            </button>
+
+        </section>
+
+
+
+        <!-- =========================
+             AKTIVITAS 04: KUIS EVALUASI
+        ========================== -->
+        <section id="quiz-screen" class="activity-screen">
+
+            <div class="activity-work-header">
+                <button class="back-to-list" onclick="backToActivities()">← Kembali ke aktivitas</button>
+                <span class="activity-tag">AKTIVITAS 04</span>
+            </div>
+
+            <div class="activity-work-title">
+                <span class="activity-icon">📝</span>
+                <div>
+                    <h1>Kuis Evaluasi</h1>
+                    <p>Uji pemahamanmu tentang iman kepada hari akhir.</p>
+                </div>
+            </div>
+
+            <div class="instruction-box">
+                <strong>Petunjuk pengerjaan</strong>
+                <p>
+                    Pilih satu jawaban yang paling tepat pada setiap soal.
+                    Setelah selesai, tekan tombol kirim jawaban.
+                </p>
+            </div>
+
+            <form id="quiz-form">
+
+                <div class="quiz-question">
+                    <span class="question-label">SOAL 01</span>
+                    <h3>Iman kepada hari akhir berarti meyakini bahwa...</h3>
+
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-1" value="a">
+                        <span>Kehidupan dunia berlangsung selamanya.</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-1" value="b">
+                        <span>Kehidupan dunia akan berakhir dan manusia dibangkitkan untuk mempertanggungjawabkan amalnya.</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-1" value="c">
+                        <span>Manusia dapat mengetahui waktu terjadinya kiamat.</span>
+                    </label>
+                </div>
+
+                <div class="quiz-question">
+                    <span class="question-label">SOAL 02</span>
+                    <h3>Peristiwa dibangkitkannya manusia dari alam kubur disebut...</h3>
+
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-2" value="a">
+                        <span>Yaumul Ba'ats</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-2" value="b">
+                        <span>Yaumul Hisab</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-2" value="c">
+                        <span>Yaumul Mizan</span>
+                    </label>
+                </div>
+
+                <div class="quiz-question">
+                    <span class="question-label">SOAL 03</span>
+                    <h3>Yaumul Mizan merupakan peristiwa...</h3>
+
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-3" value="a">
+                        <span>Dikumpulkannya manusia di Padang Mahsyar.</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-3" value="b">
+                        <span>Penimbangan amal perbuatan manusia.</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-3" value="c">
+                        <span>Dibangkitkannya manusia dari alam kubur.</span>
+                    </label>
+                </div>
+
+                <div class="quiz-question">
+                    <span class="question-label">SOAL 04</span>
+                    <h3>Salah satu hikmah beriman kepada hari akhir adalah...</h3>
+
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-4" value="a">
+                        <span>Menumbuhkan sikap bertanggung jawab atas perbuatan.</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-4" value="b">
+                        <span>Membuat manusia bebas melakukan apa saja.</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-4" value="c">
+                        <span>Mendorong manusia hanya mengejar kehidupan dunia.</span>
+                    </label>
+                </div>
+
+                <div class="quiz-question">
+                    <span class="question-label">SOAL 05</span>
+                    <h3>Contoh penerapan iman kepada hari akhir adalah...</h3>
+
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-5" value="a">
+                        <span>Berbuat baik hanya ketika dilihat orang lain.</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-5" value="b">
+                        <span>Mengabaikan tanggung jawab selama tidak diketahui orang lain.</span>
+                    </label>
+                    <label class="choice-option">
+                        <input type="radio" name="quiz-5" value="c">
+                        <span>Menjaga kejujuran dan amanah dalam kehidupan sehari-hari.</span>
+                    </label>
+                </div>
+
+                <div id="quiz-feedback" class="activity-feedback" aria-live="polite"></div>
+
+                <div class="activity-actions">
+                    <button type="button" class="primary-button" onclick="checkQuiz()">Kirim Jawaban</button>
+                    <button type="reset" class="secondary-button" onclick="resetQuiz()">Ulangi</button>
+                </div>
+
+            </form>
+
+            <button class="complete-button" id="quiz-complete" onclick="completeActivity(4)" hidden>
+                Selesai dan Kembali ke Aktivitas →
+            </button>
+
+        </section>
+
+
+        <!-- HASIL AKHIR -->
+        <section id="result-screen" class="activity-screen">
+            <div class="result-card">
+                <span class="result-icon">🎉</span>
+                <span class="activity-eyebrow">CONGRATULATIONS!</span>
+                <h1>Hebat, Kamu Telah Menyelesaikan Aktivitas!</h1>
+                <p>
+                    Terus pertahankan semangat belajarmu.
+                    Semoga pemahaman tentang iman kepada hari akhir
+                    dapat diterapkan dalam kehidupan sehari-hari.
+                </p>
+
+                <div class="result-score">
+                    <strong id="final-score">0/4</strong>
+                    <span>Aktivitas selesai</span>
+                </div>
+
+                <button class="primary-button" onclick="showScreen('activity-home')">
+                    Kembali ke Daftar Aktivitas
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- NAVIGASI BAWAH -->
+    <footer class="activity-footer">
+        <a href="materi.html" class="nav-bottom-btn nav-back">
+            <span class="nav-arrow">←</span>
+            <span>
+                <strong>Materi</strong>
+                <small>Kembali ke pembelajaran</small>
+            </span>
+        </a>
+
+        <a href="kuis.html" class="nav-bottom-btn nav-next">
+            <span>
+                <strong>Kuis</strong>
+                <small>Lanjut ke Kuis</small>
+            </span>
+            <span class="nav-arrow">→</span>
+        </a>
+    </footer>
+
+
+    <!-- JAVASCRIPT AKTIVITAS -->
+    <script>
+        const completedActivities = new Set();
+        let activityScores = {};
+
+        function showScreen(screenId) {
+            document.querySelectorAll(".activity-screen").forEach(screen => {
+                screen.classList.remove("active");
+            });
+
+            const target = document.getElementById(screenId);
+            target.classList.add("active");
+
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+
+        function openActivity(screenId) {
+            showScreen(screenId);
+        }
+
+        function backToActivities() {
+            showScreen("activity-home");
+        }
+
+        function updateProgress() {
+            const count = completedActivities.size;
+            document.getElementById("progress-text").textContent =
+                count + " dari 4 aktivitas selesai";
+
+            document.getElementById("progress-fill").style.width =
+                (count / 4 * 100) + "%";
+
+            if (count === 4) {
+                document.getElementById("final-score").textContent = "4/4";
+                showScreen("result-screen");
+            }
+        }
+
+        function completeActivity(number) {
+            completedActivities.add(number);
+            updateProgress();
+            showScreen("activity-home");
+        }
+
+        function showFeedback(elementId, message, type) {
+            const feedback = document.getElementById(elementId);
+            feedback.textContent = message;
+            feedback.className = "activity-feedback " + type;
+        }
+
+
+        // AKTIVITAS 01: MATCHING
+        function checkMatching() {
+            const answers = ["b", "a", "c", "d", "e"];
+            let score = 0;
+            let answered = true;
+
+            answers.forEach((answer, index) => {
+                const selected = document.getElementById("match-" + (index + 1)).value;
+
+                if (!selected) answered = false;
+                if (selected === answer) score++;
+            });
+
+            if (!answered) {
+                showFeedback("match-feedback", "Lengkapi semua pasangan terlebih dahulu, ya!", "warning");
+                return;
+            }
+
+            activityScores[1] = score;
+            showFeedback(
+                "match-feedback",
+                "Kamu menjawab benar " + score + " dari 5 pasangan. " +
+                (score === 5 ? "Sempurna! Semua jawaban tepat." : "Pelajari kembali pasangan yang belum tepat."),
+                score === 5 ? "success" : "warning"
+            );
+
+            document.getElementById("match-complete").hidden = false;
+        }
+
+        function resetMatching() {
+            for (let i = 1; i <= 5; i++) {
+                document.getElementById("match-" + i).value = "";
+            }
+
+            document.getElementById("match-feedback").className = "activity-feedback";
+            document.getElementById("match-feedback").textContent = "";
+            document.getElementById("match-complete").hidden = true;
+        }
+
+
+        
+// AKTIVITAS 02: ORDERING
+
+function refreshOrderNumbers() {
+    document.querySelectorAll("#order-list .order-item").forEach((item, index) => {
+        item.querySelector(".order-number").textContent = index + 1;
+    });
+}
+
+// DRAG AND DROP
+function initOrderDragDrop() {
+    const list = document.getElementById("order-list");
+
+    if (!list || list.dataset.dragReady === "true") return;
+    list.dataset.dragReady = "true";
+
+    let draggedItem = null;
+
+    list.addEventListener("pointerdown", function(event) {
+        const handle = event.target.closest(".drag-handle");
+        if (!handle) return;
+
+        draggedItem = handle.closest(".order-item");
+        draggedItem.classList.add("is-dragging");
+
+        handle.setPointerCapture(event.pointerId);
+    });
+
+    list.addEventListener("pointermove", function(event) {
+        if (!draggedItem) return;
+
+        const otherItems = [...list.querySelectorAll(
+            ".order-item:not(.is-dragging)"
+        )];
+
+        let target = null;
+
+        for (const item of otherItems) {
+            const rect = item.getBoundingClientRect();
+
+            if (event.clientY < rect.top + rect.height / 2) {
+                target = item;
+                break;
+            }
+        }
+
+        list.querySelectorAll(".order-item").forEach(item => {
+            item.classList.remove("drag-over");
+        });
+
+        if (target) {
+            target.classList.add("drag-over");
+            list.insertBefore(draggedItem, target);
+        } else {
+            list.appendChild(draggedItem);
+        }
+    });
+
+    function finishDrag() {
+        if (!draggedItem) return;
+
+        draggedItem.classList.remove("is-dragging");
+
+        list.querySelectorAll(".order-item").forEach(item => {
+            item.classList.remove("drag-over");
+        });
+
+        draggedItem = null;
+        refreshOrderNumbers();
+    }
+
+    list.addEventListener("pointerup", finishDrag);
+    list.addEventListener("pointercancel", finishDrag);
+}
+
+function checkOrder() {
+    const items = [...document.querySelectorAll("#order-list .order-item")];
+
+    const correct = items.every((item, index) =>
+        Number(item.dataset.step) === index
+    );
+
+    showFeedback(
+        "order-feedback",
+        correct
+            ? "Hebat! Urutan peristiwa yang kamu susun sudah tepat."
+            : "Urutannya belum tepat. Coba periksa kembali tahapan peristiwanya.",
+        correct ? "success" : "warning"
+    );
+
+    if (correct) {
+    document.getElementById("order-complete").hidden = false;
+    activityScores[2] = 1;
+} else {
+    document.getElementById("order-complete").hidden = true;
+}
+}
+
+function resetOrder() {
+    const list = document.getElementById("order-list");
+
+    const correctOrder = ["Yaumul Barzakh", "Yaumul Ba'ats", "Yaumul Mahsyar",
+                          "Yaumul Hisab", "Yaumul Mizan", "Yaumul Jaza'"];
+
+    const items = [...list.querySelectorAll(".order-item")];
+
+    correctOrder.forEach(name => {
+        const item = items.find(el =>
+            el.querySelector("strong").textContent.trim() === name
+        );
+
+        if (item) list.appendChild(item);
+    });
+
+    refreshOrderNumbers();
+
+    document.getElementById("order-feedback").className = "activity-feedback";
+    document.getElementById("order-feedback").textContent = "";
+    document.getElementById("order-complete").hidden = true;
+}
+
+initOrderDragDrop();
+refreshOrderNumbers();
+
+
+
+        // AKTIVITAS 03: CASE STUDY
+        function checkCases() {
+            const answers = ["b", "c", "a"];
+            let score = 0;
+            let answered = true;
+
+            answers.forEach((answer, index) => {
+                const selected = document.querySelector('input[name="case-' + (index + 1) + '"]:checked');
+
+                if (!selected) answered = false;
+                else if (selected.value === answer) score++;
+            });
+
+            if (!answered) {
+                showFeedback("case-feedback", "Jawab semua studi kasus terlebih dahulu, ya!", "warning");
+                return;
+            }
+
+            activityScores[3] = score;
+
+            showFeedback(
+                "case-feedback",
+                "Jawaban tepat: " + score + " dari 3 kasus. " +
+                (score === 3 ? "Bagus sekali! Kamu sudah memahami penerapannya." : "Yuk, pelajari kembali nilai kejujuran, amanah, dan tanggung jawab."),
+                score === 3 ? "success" : "warning"
+            );
+
+            document.getElementById("case-complete").hidden = false;
+        }
+
+        function resetCases() {
+            document.querySelectorAll('input[name^="case-"]').forEach(input => {
+                input.checked = false;
+            });
+
+            document.getElementById("case-feedback").className = "activity-feedback";
+            document.getElementById("case-feedback").textContent = "";
+            document.getElementById("case-complete").hidden = true;
+        }
+
+
+        // AKTIVITAS 04: QUIZ
+        function checkQuiz() {
+            const answers = ["b", "a", "b", "a", "c"];
+            let score = 0;
+            let answered = true;
+
+            answers.forEach((answer, index) => {
+                const selected = document.querySelector('input[name="quiz-' + (index + 1) + '"]:checked');
+
+                if (!selected) answered = false;
+                else if (selected.value === answer) score++;
+            });
+
+            if (!answered) {
+                showFeedback("quiz-feedback", "Jawab semua soal sebelum mengirim jawaban, ya!", "warning");
+                return;
+            }
+
+            activityScores[4] = score;
+
+            showFeedback(
+                "quiz-feedback",
+                "Skor kamu: " + score + " dari 5. " +
+                (score === 5 ? "Luar biasa! Semua jawaban benar." : "Tetap semangat belajar dan coba pahami kembali materi yang belum dikuasai."),
+                score >= 4 ? "success" : "warning"
+            );
+
+            document.getElementById("quiz-complete").hidden = false;
+        }
+
+        function resetQuiz() {
+            document.getElementById("quiz-feedback").className = "activity-feedback";
+            document.getElementById("quiz-feedback").textContent = "";
+            document.getElementById("quiz-complete").hidden = true;
+        }
+    </script>
+
+</body>
+</html>
